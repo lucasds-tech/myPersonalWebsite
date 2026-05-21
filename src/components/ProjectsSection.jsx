@@ -2,6 +2,7 @@ import { useRef, useState, useEffect } from 'react';
 import { motion, useInView, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Github, ChevronLeft, ChevronRight, ChevronDown, LayoutGrid } from 'lucide-react';
 import { projects } from '../data/projects.js';
+import './ProjectsSection.css';
 import { BorderBeam } from './ui/border-beam.jsx';
 
 const PAGE_SIZE = 3;

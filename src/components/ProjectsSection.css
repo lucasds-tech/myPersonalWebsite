@@ -80,3 +80,83 @@
 [data-theme="light"] .proj__card-overlay {
   background: linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.25) 100%);
 }
+
+.proj__card-hint {
+  position: absolute;
+  top: 13px; right: 13px;
+  display: flex; align-items: center; gap: 5px;
+  padding: 5px 12px;
+  background: rgba(0,0,0,0.78);
+  border: 1px solid rgba(128,128,128,0.14);
+  border-radius: 100px;
+  font-family: var(--font-mono);
+  font-size: 9px; font-weight: 900;
+  letter-spacing: 2px;
+  color: rgba(128,128,128,0.7);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.proj__card-img-wrap:hover .proj__card-hint { opacity: 1; }
+
+/* -- Body: centralizado full -- */
+.proj__card-body {
+  width: 100%;
+  padding: 36px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centralizando: title, desc, tags, links */
+  gap: 20px;
+  text-align: center;
+}
+
+.proj__card-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 68px);
+  font-weight: 900;
+  color: var(--text);
+  letter-spacing: 6px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.proj__card-desc {
+  font-family: var(--font-mono);
+  font-size: clamp(12px, 1.3vw, 14px);
+  font-weight: 700;
+  color: var(--gray-500);
+  line-height: 1.85;
+  max-width: 480px;
+  text-align: center;
+}
+
+/* Tags - linha centralizada */
+.proj__card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.proj__tag {
+  display: inline-flex; align-items: center;
+  padding: 7px 16px;
+  border-radius: 100px;
+  background: rgba(128,128,128,0.05);
+  border: 2px solid rgba(128,128,128,0.18);
+  font-family: var(--font-mono);
+  font-size: 10px; font-weight: 900;
+  letter-spacing: 2.5px;
+  color: var(--gray-300);
+  text-transform: uppercase;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.proj__tag:hover { background: rgba(128,128,128,0.1); border-color: rgba(128,128,128,0.4); color: var(--text); }
+
+/* Links - linha centralizada */
+.proj__card-links {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

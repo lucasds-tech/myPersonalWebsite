@@ -46,7 +46,7 @@ export const projects = [
     id: 2,
     title: 'SAFEENTRY SYSTEM',
     description: 'Sistema desenvolvido para controle de acesso, cadastro de moradores e gerenciamento de visitantes em condomínios residenciais.',
-    tags: ['JAVA', 'SPRING BOOT', 'SRING DATA JPA', 'REACT', 'NEXT.JS', 'TAILWIND CSS', 'POSTGRESQL'],
+    tags: ['JAVA', 'SPRING BOOT', 'REACT', 'NEXT.JS', 'TAILWIND CSS', 'POSTGRESQL'],
     github: 'https://github.com/lucasds-tech/safeentry-system',
     images: [
       p2_1,

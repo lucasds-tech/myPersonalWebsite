@@ -140,7 +140,7 @@ function ThemeToggle({ drawer = false }) {
 
 /* - Resume: apenas o ícone, legenda aparece ao passar o mouse */
 function ResumeButton({ isMobile }) {
-  const URL = '/Lucas da Silva — CV.pdf';
+  const URL = '/resume-lucas-da-silva.pdf';
   if (isMobile) {
     return (
       <a href={URL} target="_blank" rel="noreferrer"

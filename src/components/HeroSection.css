@@ -199,7 +199,7 @@
   .hero { padding: 90px 20px 70px; min-height: 100svh; }
   .hero__content { gap: 18px; }
   .hero__avatar-beam-wrap { width: 170px; height: 170px; } .hero__avatar-ring { width: 170px; height: 170px; }
-  .hero__title { font-size: clamp(24px, 11vw, 32px); letter-spacing: 0.5px; white-space: nowrap; }
+  .hero__title { font-size: clamp(30px, 11vw, 45px); letter-spacing: 0.5px; white-space: nowrap; }
   .hero__subtitle { font-size: clamp(16px, 5.5vw, 28px); letter-spacing: 3px; }
   .hero__cta { padding: 13px 36px; font-size: 24px; letter-spacing: 5px; }
 }

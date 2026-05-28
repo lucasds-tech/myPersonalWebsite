@@ -1,6 +1,7 @@
 /* botões CTA grandes, exibidos apenas como ícones quando inativos, expandem-se ao passar o mouse */
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import './GetInTouch.css';
 
 const WHATSAPP_URL = 'https://wa.me/5511951391535';
 const EMAIL        = 'lucas.dasilva09@hotmail.com';

@@ -6,6 +6,7 @@ import './GetInTouch.css';
 const WHATSAPP_URL = 'https://wa.me/5511951391535';
 const EMAIL        = 'lucas.dasilva09@hotmail.com';
 const GITHUB_URL   = 'https://github.com/lucasds-tech';
+const LINKEDIN_URL = 'https://www.linkedin.com/in/lucasds-tech';
 
 const BUTTONS = [
   {
@@ -36,6 +37,15 @@ const BUTTONS = [
       </svg>
     ),
   },
+  {
+    label: 'LINKEDIN',
+    href: LINKEDIN_URL,
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.1c.67-1.27 2.3-2.6 4.74-2.6 5.06 0 5.99 3.33 5.99 7.66V24h-5v-7.7c0-1.84-.03-4.21-2.57-4.21-2.57 0-2.96 2.01-2.96 4.08V24h-5V8z"/>
+      </svg>
+    ),
+  },  
 ];
 
 const fadeUp = {

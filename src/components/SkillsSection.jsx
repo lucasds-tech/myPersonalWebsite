@@ -3,10 +3,11 @@ import { motion, useInView } from 'framer-motion';
 import './SkillsSection.css';
 
 const CATEGORIES = [
-  { label: 'LANGUAGES',              items: ['JAVA', 'C#', 'JAVASCRIPT'] },
-  { label: 'FRAMEWORKS & LIBRARIES', items: ['SPRING BOOT', '.NET', 'REACT', 'NODE.JS'] },
-  { label: 'DATABASES',              items: ['POSTGRESQL', 'MONGODB'] },
-  { label: 'DEVOPS & TOOLS',         items: ['GIT', 'GITHUB', 'DOCKER', 'SAT', 'SELENIUM', 'JMETER', 'FIGMA'] },
+  { label: 'BACK-END', items: ['JAVA', 'SPRING FRAMEWORK', 'REST APIs', 'C#', '.NET'] },
+  { label: 'QUALITY ENGINEERING', items: ['SELENIUM', 'JMETER', 'UNIT TESTS', 'INTEGRATION TESTS'] },
+  { label: 'DATABASES', items: ['POSTGRESQL', 'MONGODB', 'MYSQL'] },
+  { label: 'DEVOPS & TOOLS', items: ['GIT', 'GITHUB', 'CI/CD', 'DOCKER', 'KUBERNETES', 'AWS', 'SAT'] },
+  { label: 'FRONT-END', items: ['JAVASCRIPT', 'REACT']}
 ];
 
 function SkillPill({ item, index, inView }) {

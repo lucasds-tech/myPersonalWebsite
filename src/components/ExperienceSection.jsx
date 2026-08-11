@@ -5,11 +5,13 @@ import './ExperienceSection.css';
 
 const ITEMS = [
   { type: 'work', period: '2025 — NOW',  role: 'Backend Developer Intern',  org: 'F1RST Digital Services · Santander',
-    desc: `Desenvolvimento e manutenção de APIs REST utilizando Java e Spring Boot, com foco na implementação de novas 
-    funcionalidades e evolução de sistemas. Atuação na criação de testes automatizados, definição de fluxos de 
-    processamento e melhoria contínua do código, seguindo boas práticas de engenharia de software. Experiência com testes 
-    funcionais, não funcionais e de regressão, contribuindo para a qualidade, estabilidade e confiabilidade da plataforma. 
-    Participação ativa em cerimônias ágeis, incluindo daily, refinement, planning e review.`},
+    desc: `Atuação no desenvolvimento e manutenção de APIs REST utilizando Java e Spring Boot, participando da implementação 
+    de novas funcionalidades, evolução de sistemas e definição de fluxos de processamento. Experiência com testes unitários, 
+    de integração, funcionais, não funcionais, regressão e validações de APIs, utilizando ferramentas como JUnit, Mockito e 
+    Postman. Atuação na análise de logs e evidências em ambientes Kubernetes (EKS), contribuindo para a identificação de falhas 
+    e validação dos fluxos de negócio. Participação em atividades de automação de testes e melhoria contínua da qualidade do 
+    software, seguindo boas práticas de engenharia e princípios de código limpo. Participação ativa nas cerimônias ágeis (Scrum), incluindo daily, 
+    refinement, planning e review.`},
     
   { type: 'work', period: '2022 — 2025', role: 'Army Corporal',             org: '22° BLOG AMV · Exército Brasileiro',
     desc: `Atuação no suporte de TI da unidade, realizando manutenção preventiva e corretiva de equipamentos, instalação e 

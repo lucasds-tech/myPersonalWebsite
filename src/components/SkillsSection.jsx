@@ -3,10 +3,10 @@ import { motion, useInView } from 'framer-motion';
 import './SkillsSection.css';
 
 const CATEGORIES = [
-  { label: 'BACK-END', items: ['JAVA', 'SPRING FRAMEWORK', 'REST APIs', 'C#', '.NET'] },
-  { label: 'QUALITY ENGINEERING', items: ['SELENIUM', 'JMETER', 'UNIT TESTS', 'INTEGRATION TESTS'] },
+  { label: 'BACK-END', items: ['JAVA', 'SPRING FRAMEWORK', 'APIs REST', 'C#', '.NET'] },
+  { label: 'QUALITY ENGINEERING', items: ['SELENIUM', 'CUCUMBER', 'PLAYWRIGHT', 'JMETER', 'UNIT TESTS', 'INTEGRATION TESTS'] },
   { label: 'DATABASES', items: ['POSTGRESQL', 'MONGODB', 'MYSQL'] },
-  { label: 'DEVOPS & TOOLS', items: ['GIT', 'GITHUB', 'CI/CD', 'DOCKER', 'KUBERNETES', 'AWS', 'SAT'] },
+  { label: 'DEVOPS & TOOLS', items: ['GIT', 'GITHUB', 'CI/CD', 'DOCKER', 'KUBERNETES', 'AWS', 'GRAFANA', 'DYNATRACE'] },
   { label: 'FRONT-END', items: ['JAVASCRIPT', 'REACT']}
 ];
 

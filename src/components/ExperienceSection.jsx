@@ -29,6 +29,12 @@ const ITEMS = [
     disponibilidade dos veículos e apoio às atividades de manutenção preventiva. Responsável pela organização da garagem, 
     conferência de documentação e suporte às inspeções operacionais.` },
 
+  { type: 'work', period: '2017',        role: 'Waiter',              org: 'Esporte Clube Pinheiros · CCR',
+    desc: `Atuação como garçom no Esporte Clube Pinheiros, realizando atendimento aos associados e convidados, organização 
+    das mesas e suporte à equipe durante o serviço. Experiência que contribuiu para o desenvolvimento da comunicação, 
+    responsabilidade, agilidade e trabalho em equipe.
+` },
+
   { type: 'edu',  period: '2024 — 2026', role: "Technologist in Systems Analysis and Development", org: 'University Nove de Julho',
     desc: `Formação em ADS com foco no desenvolvimento Full Stack. Capacitação em análise, projeto, 
     implementação, testes, implantação e manutenção de sistemas, além de conhecimentos em engenharia de software, bancos de dados, 
